@@ -37,7 +37,7 @@ The Titanic sank in 1912 killing 1502 out of 2224 passengers. Survival was not r
 | Wrong Predictions | 36 / 179 |
 
 ## 🔢 Confusion Matrix
-![Confusion Matrix](confusion_matrix.png)
+![Confusion Matrix](confused-matrix.png)
 
 | | Predicted Died | Predicted Survived |
 |---|---|---|
